@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Mind Map Shell",
+  "description": "A React single-page mind mapping application shell with a fixed layout.",
+  "requestFramePermissions": []
+}
